@@ -9,6 +9,7 @@ LINE = (
 
 
 def main() -> None:
+    assert 1 <= len(LINE) <= 160 and "\n" not in LINE
     out = os.environ.get("ENTRY_OUT", "/output/entry.txt")
     parent = os.path.dirname(out)
     if parent:
